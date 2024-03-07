@@ -1,0 +1,2 @@
+- Lições aprendidas com o trabalho em termos de práticas de bons projetos de software.
+- Dificuldades encontradas.
