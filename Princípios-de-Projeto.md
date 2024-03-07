@@ -1,0 +1,2 @@
+- Descreva cada princípio de projeto utilizado no contexto do software.
+- Para cada princípio de projeto utilizado, forneça um snippet (trecho de código) que o utilize.
