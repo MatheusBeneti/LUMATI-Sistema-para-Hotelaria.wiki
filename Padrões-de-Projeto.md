@@ -1,0 +1,2 @@
+Descreva cada padrão de projeto utilizado no contexto do software.
+Para cada padrão de projeto utilizado, forneça um snippet (trecho de código) que o utilize.
