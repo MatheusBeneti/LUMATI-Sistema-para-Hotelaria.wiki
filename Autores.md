@@ -1,1 +1,3 @@
-- Listar os nomes dos integrantes do grupo
+## Matheus Beneti
+## Tiago Reis
+## Lucas Manzato
