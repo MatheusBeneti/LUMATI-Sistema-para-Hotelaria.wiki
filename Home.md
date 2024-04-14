@@ -42,6 +42,10 @@ Temos três diferentes tipos de quarto, o quarto simples que conta apenas com a 
 Como podemos ver todos os atributos de nossas classes são do tipo private, assim proporcionando o encapsulamento, o ocultamento de informação visa proteger os detalhes internos de um módulo ou componente. Isso foi alcançado através interfaces bem definidas, escondendo complexidades desnecessárias e deixando cada módulo com uma responsabilidade clara e limitada. Assim aplicando tambem o principio da Integridade Conceitual e o da Coesão. <br>
 ![image](https://github.com/MatheusBeneti/LUMATI-Sistema-para-Hotelaria/assets/111758048/de6cec71-73ef-485f-87b7-d513fdce52a6)
 
+## Funcionamento:
+Ex: Post na rota /rooms <br>
+![image](https://github.com/MatheusBeneti/LUMATI-Sistema-para-Hotelaria/assets/111758048/9cc91daf-4336-42c3-b16f-4a085efd5232)
+
 ## Framework
 ### JPA: Spring Data JPA é uma parte do ecossistema Spring que simplifica a interação com bancos de dados relacionais usando a Java Persistence API (JPA).
 ![image](https://github.com/MatheusBeneti/LUMATI-Sistema-para-Hotelaria/assets/111758048/afc60e3c-248b-4b4c-aa50-639f951e6c01)
@@ -51,7 +55,7 @@ Como vantagens podemos citar os Princípios de Projeto que ajudam bastante no si
 Como desvantagem talvez a maior seja o aclopamente dos modulos, pois não é possivel criar um quarto sem que um cliente ja esteja cadastrado.
 
 # Conclusão
-Finalizando entendemos a importância de se utilziar os Padrões de Projeto e os Princípios de Projeto, assim como modelar um banco de dados, a construção de API e interface WEB
+Finalizando, entendemos a importância de se utilziar os Padrões de Projeto e os Princípios de Projeto, assim como modelar um banco de dados, a construção de API e interface WEB
 
 ## Dificuldades Encontradas
 O maior desafio foi o da integração dos Padrões de Projeto nesse sistema.
